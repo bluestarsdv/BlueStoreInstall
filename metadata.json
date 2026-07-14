@@ -1,0 +1,6 @@
+{
+  "name": "Blue Store",
+  "description": "Loja de aplicativos open-source conectada ao GitHub com atualizações automáticas e gerenciador de bibliotecas para desenvolvedores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
