@@ -14,10 +14,10 @@ jobs:
     - name: Checkout do código
       uses: actions/checkout@v4
 
-    - name: Configurar o Java JDK 17
+    - name: Configurar o Java JDK 21 (Correção KSP)
       uses: actions/setup-java@v4
       with:
-        java-version: '17'
+        java-version: '21'
         distribution: 'temurin'
 
     - name: Instalar o Gradle Wrapper
@@ -26,8 +26,8 @@ jobs:
     - name: Dar permissão de execução para o Gradle
       run: chmod +x gradlew
 
-    - name: Compilar o APK (Build Release)
-      run: ./gradlew assembleRelease
+    - name: Compilar o APK (Limpar e Build Release)
+      run: ./gradlew clean assembleRelease
 
     - name: Salvar o APK gerado
       uses: actions/upload-artifact@v4
